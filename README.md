@@ -1,2 +1,2 @@
 # logo
-ZEROK/USDT logos 
+ZRK/USDT logo
